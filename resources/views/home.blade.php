@@ -8,7 +8,7 @@
 <section id="home" class="relative h-[80vh] flex items-center justify-center text-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1920&q=80');">
     <div class="bg-black bg-opacity-50 absolute inset-0"></div>
     <div class="relative z-10 max-w-2xl mx-auto text-white">
-        <h1 class="text-4xl md:text-5xl font-bold mb-4">Keindahan Dalam Setiap Kelopak</h1>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">{{ $judul }}</h1>
         <p class="mb-6 text-lg">Temukan rangkaian bunga segar untuk momen spesial Anda di FlowerBloom.</p>
         <a href="#produk" class="flower-gradient-bg px-6 py-3 rounded-lg font-semibold hover-lift text-white">Lihat Koleksi</a>
     </div>
